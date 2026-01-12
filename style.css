@@ -1,0 +1,172 @@
+:root {
+    --Red: hsl(0, 100%, 74%) ;
+    --Green: hsl(154, 59%, 51%);
+    --Purple: hsl(248, 32%, 49%);
+    --Darkgray: hsl(249, 10%, 26%);
+    --Gray: hsl(246, 25%, 77%);
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    background-color: var(--Red);
+    background-image: url(./images/bg-intro-desktop.png);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.container {
+    display: flex;
+    max-width: 1110px;
+    align-items: center;
+    gap: 3rem;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.signup-container {
+    flex: 1;
+}
+
+.promo-banner {
+    background-color: var(--Purple);
+    padding: 1.25rem;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 0px rgba(0,0,0,0.2);
+    margin-bottom: 1.5rem;
+}
+
+.signup-form {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 0px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+input {
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--Darkgray);
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: 600;
+    width: 100%;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--Darkgray);
+}
+
+button {
+    background-color: var(--Green);
+    color: white;
+    text-transform: uppercase;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 0 3px hsl(154, 59%, 40%), 0 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.terms {
+    color: var(--Gray);
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.terms a {
+    color: var(--Red);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro-text h1 {
+        font-size: 1.75rem;
+    }
+
+    body {
+        background-image: url(./images/bg-intro-mobile.png);
+    }
+}
+
+
+.input-group {
+    position: relative;
+    width: '100%';
+}
+
+.error-icon, .error-text {
+    display: none;
+}
+
+.error-text {
+    color: var(--Red);
+    font-size: 0.7rem;
+    font-style: italic;
+    text-align: right;
+    margin-top: 0.3rem;
+    font-weight: 500;
+}
+
+.error-icon {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+}
+
+.input-group.error input {
+    border: 0.125rem solid var(--Red);
+    color: var(--Red);
+}
+
+.input-group.error .error-icon,
+.input-group.error .error-text {
+    display: block;
+}
+
+.input-group.error input::placeholder {
+    color: var(--Red);
+    opacity: 0.5;
+}

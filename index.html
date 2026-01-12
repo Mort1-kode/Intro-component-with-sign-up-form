@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Intro component with sign up form</title>
+<script src="app.js" defer></script>
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+
+  <section class="intro-text">
+  <h1>Learn to code by watching others</h1>
+  <p>See how experienced developers solve problems in real-time. Watching scripted tutorials is great, 
+  but understanding how developers think is invaluable.</p> 
+  </section>
+
+<section class="signup-container">
+  <div class="promo-banner">
+  <p><strong>Try it free 7 days</strong> then $20/mo. thereafter</p>
+</div>
+
+<form class="signup-form" id="registrationForm">
+
+  <div class="input-group">
+<input type="text" id="firstname" placeholder="First Name" aria-label="First Name"> 
+<img src="/images/icon-error.svg" alt="" class="error-icon">
+<p class="error-text">Last Name cannot be empty</p>
+</div>
+
+<div class="input-group">
+<input type="text" id="lastname" placeholder="Last Name" aria-label="Last Name"> 
+<img src="images/icon-error.svg" alt="" class="error-icon">
+<p class="error-text">Last Name cannot be empty</p>
+</div>
+
+<div class="input-group">
+  <input type="email" id="email" placeholder="Email Address" aria-label="Email Address"> 
+  <img src="images/icon-error.svg" alt="" class="error-icon">
+  <p class="error-text">Looks like this isd not an email</p>
+</div>
+
+<div class="input-group">
+  <input type="password" id="password" placeholder="Password" aria-label="Password">
+  <img src="images/icon-error.svg" alt="" class="error-icon"> 
+  <p class="error-text">Password cannot be empty</p>
+</div>
+
+  <button type="submit">Claim your free trial </button>
+
+
+  <p class="terms">By clicking the button, you are agreeing to our <a href="#">Terms and Services</a></p>
+
+  </form>
+  </section>
+
+  </main>
+
+  <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Morten</a>.
+    </p>
+  </footer>
+
+</body>
+</html>
